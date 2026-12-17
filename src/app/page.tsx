@@ -16,11 +16,11 @@ export default function Home() {
       <Navbar />
       <Hero />
       <Stats />
+      <Projects />
       <About />
       <TechStack />
       <Services />
       <Experience />
-      <Projects />
       <Contact />
 
       <Footer />
