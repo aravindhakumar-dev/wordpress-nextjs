@@ -29,7 +29,7 @@ export default function Navbar() {
           <AkLogo size="md" showName={true} />
         </Link>
 
-        <nav className="hidden gap-8 md:flex">
+        <nav className="hidden gap-5 min-[1140px]:flex">
           {navItems.map((item) => (
             <Link
               key={item.name}
@@ -41,7 +41,7 @@ export default function Navbar() {
           ))}
         </nav>
 
-        <div className="hidden md:flex items-center gap-3">
+        <div className="hidden min-[1140px]:flex items-center gap-3">
           <a
             href="https://wa.me/919585367311?text=Hi%20Aravindhakumar,%20I%20would%20like%20to%20discuss%20a%20web%20or%20AI%20project."
             target="_blank"
@@ -62,7 +62,7 @@ export default function Navbar() {
 
         <button
           onClick={() => setOpen(!open)}
-          className="text-white md:hidden p-2.5 -mr-2 min-h-[44px] min-w-[44px] flex items-center justify-center rounded-xl hover:bg-white/5 active:scale-95 transition"
+          className="text-white min-[1140px]:hidden p-2.5 -mr-2 min-h-[44px] min-w-[44px] flex items-center justify-center rounded-xl hover:bg-white/5 active:scale-95 transition"
           aria-label="Toggle Navigation Menu"
         >
           {open ? <X size={26} /> : <Menu size={26} />}
@@ -70,7 +70,7 @@ export default function Navbar() {
       </div>
 
       {open && (
-        <div className="border-t border-white/10 bg-[#050816]/98 backdrop-blur-2xl md:hidden max-h-[calc(100dvh-5rem)] overflow-y-auto shadow-2xl">
+        <div className="border-t border-white/10 bg-[#050816]/98 backdrop-blur-2xl min-[1140px]:hidden max-h-[calc(100dvh-5rem)] overflow-y-auto shadow-2xl">
           <nav className="container-width flex flex-col py-4 pb-8">
             {navItems.map((item) => (
               <Link

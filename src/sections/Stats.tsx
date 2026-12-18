@@ -19,15 +19,15 @@ const stats = [
 
 export default function Stats() {
   return (
-    <section className="section-spacing">
+    <section className="metrics border-y border-white/10 py-8">
       <div className="container-width">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-3.5 sm:gap-6">
           {stats.map((item) => (
             <div
               key={item.label}
-              className="rounded-3xl border border-white/10 bg-white/5 p-5 sm:p-8 transition hover:border-cyan-400/40"
+              className="border-l border-white/15 pl-4 sm:pl-7"
             >
-              <h3 className="text-3xl sm:text-4xl font-extrabold text-cyan-400 tracking-tight">
+              <h3 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
                 {item.number}
               </h3>
 
